@@ -1,0 +1,26 @@
+.progressBar {
+  height: 0.8rem;
+  width: 100%;
+  background-color: #e9e9e9;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+}
+
+.progressBarInner {
+  height: 100%;
+  background-color: var(--color-green);
+  transition: width 0.3s ease;
+  border-radius: 8px;
+}
+
+.inlinePercentages {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-direction: row-reverse;
+}
+
+.percentageValue {
+  margin-bottom: 0;
+}

@@ -1,0 +1,78 @@
+.postHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+}
+
+.postUserInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.postAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.postUserName {
+  font-weight: 600;
+  display: block;
+  color: #131927;
+}
+
+.postDate,
+.postCompanyName,
+.postText {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #777;
+}
+
+.postContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.postImage {
+  width: 100%;
+  object-fit: cover;
+  max-height: 400px;
+}
+
+.postText {
+  padding: 1rem 1.5rem;
+  margin-bottom: 0;
+}
+
+.postFooter {
+  border-top: 2px solid #b6b6b6;
+}
+
+.postActions {
+  display: flex;
+  padding-top: 1rem 1.5rem;
+}
+
+.actionButton {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 1.2rem;
+  padding: 1rem 0rem;
+  margin-inline: 2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  color: #131927;
+  transition: color 0.2s;
+
+  &:hover {
+    color: #000;
+  }
+}

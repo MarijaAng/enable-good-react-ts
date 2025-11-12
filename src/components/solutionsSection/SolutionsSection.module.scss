@@ -1,0 +1,9 @@
+.cardsContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+li {
+  margin-bottom: 0.7rem;
+}

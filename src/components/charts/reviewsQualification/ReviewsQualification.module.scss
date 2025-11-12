@@ -1,0 +1,64 @@
+.card {
+  padding: 5rem 3rem;
+}
+
+.valuesContainer {
+  display: flex;
+  gap: 1rem;
+}
+
+.negative {
+  background-color: #e2725b;
+  width: 20%;
+  height: 50px;
+  border-radius: 5px;
+}
+.neutral {
+  background-color: #ffe66d;
+  width: 30%;
+  height: 50px;
+  border-radius: 5px;
+}
+.positive {
+  background-color: #228b22;
+  width: 50%;
+  height: 50px;
+  border-radius: 5px;
+}
+
+.header {
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.legend {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}

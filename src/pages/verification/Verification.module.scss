@@ -1,0 +1,17 @@
+.progressBarSteps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 1rem;
+}
+
+.navigatingButtons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.finishButtons {
+  display: flex;
+  justify-content: end;
+  gap: 1rem;
+}

@@ -1,0 +1,29 @@
+.profileNavigation {
+  background-color: #fff;
+  padding: 1rem;
+
+  ul {
+    display: flex;
+    justify-content: space-between;
+
+    li {
+      padding: 0.5rem 1rem;
+      margin-bottom: 0;
+    }
+  }
+}
+
+.activeLink {
+  border-radius: 5px;
+  background-color: var(--color-green);
+  color: #fff;
+
+  :hover {
+    color: #fff;
+  }
+}
+
+.disabledLink {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

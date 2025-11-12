@@ -1,0 +1,23 @@
+.topActionButtons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3rem;
+}
+
+.favorite {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  p {
+    margin-bottom: 0;
+  }
+}
+
+.bottomActionButtons {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  width: 100%;
+}

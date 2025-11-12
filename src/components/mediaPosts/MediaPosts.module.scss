@@ -1,0 +1,15 @@
+.divider {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  color: #a4a8b2;
+  margin-block: 1rem;
+
+  &::before {
+    content: "";
+    flex: 1;
+    height: 1.5px;
+    background-color: #000;
+    margin-right: 1rem;
+  }
+}

@@ -1,0 +1,26 @@
+.recommendedMatches {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  .companies {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  h4 {
+    margin-bottom: 0;
+  }
+
+  .imageWrapper {
+    max-height: 200px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+
+    img {
+      object-fit: cover;
+    }
+  }
+}

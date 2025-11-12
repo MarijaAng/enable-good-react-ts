@@ -1,0 +1,24 @@
+.sectionsGap {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.subscriptionDetails {
+  font-weight: 600;
+  padding-left: 1rem;
+}
+
+.planDescription {
+  ul li {
+    list-style: disc;
+    list-style-position: inside;
+    padding-left: 1rem;
+  }
+}
+
+.navigateButtons {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}

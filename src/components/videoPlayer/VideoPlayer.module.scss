@@ -1,0 +1,21 @@
+.videoPlayer {
+  flex: 0, 0, auto;
+  display: flex;
+}
+
+.videoImage {
+  position: relative;
+  max-height: 25rem;
+  overflow: hidden;
+}
+
+.description {
+  text-align: center;
+  font-weight: 500;
+  position: absolute;
+  left: 0;
+  bottom: 1rem;
+  width: 100%;
+  background-color: #f4e48d;
+  padding: 1rem;
+}

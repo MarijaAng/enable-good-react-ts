@@ -1,0 +1,52 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+
+  @media (max-width: 768px) {
+    gap: 0.5rem;
+  }
+}
+
+.title {
+  font-weight: bold;
+  background-color: #ffffff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 0.5rem;
+  cursor: default;
+  color: #000;
+  font-size: 0.9rem;
+  box-shadow: 0px 7.4px 7.4px 0px #00000040;
+  min-width: 10rem;
+
+  @media (max-width: 768px) {
+    font-size: 0.7rem;
+    padding: 0.5rem 1rem;
+  }
+}
+
+.option {
+  background-color: #ffffff;
+  border: none;
+  padding: 0.7rem 1.3rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+  font-size: 1.1rem;
+  box-shadow: 0px 7.4px 7.4px 0px #00000040;
+
+  &:hover {
+    background-color: #b3b2b2;
+  }
+
+  @media (max-width: 768px) {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+  }
+}
+
+.selected {
+  background-color: var(--color-green);
+  color: white;
+}

@@ -1,0 +1,51 @@
+.elementsPositionLeft {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  text-align: center;
+}
+
+.elementsPositionRight {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.companyGallery {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  .galleryImageContainer {
+    max-height: 150px;
+    max-width: 300px;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+
+  h4 {
+    margin-bottom: 0;
+  }
+
+  img {
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+.companyDescription {
+  border: 1px solid var(--color-coral);
+  padding: 1.5rem 1rem;
+}
+
+.connectForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 80%;
+
+  input {
+    width: 100%;
+  }
+}

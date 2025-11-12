@@ -1,0 +1,28 @@
+.uploadContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.uploadBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px dashed #1e1e1e;
+  padding: 2rem 0rem;
+
+  .uploadIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-green);
+    color: #fff;
+    border-radius: 50%;
+    padding: 10px;
+  }
+}
+
+.subtitle {
+  margin-bottom: 0;
+}

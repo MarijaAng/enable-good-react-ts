@@ -1,0 +1,18 @@
+.small {
+  font-size: 0.7rem;
+}
+
+.cardsContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+
+  p {
+    margin-bottom: 0;
+  }
+
+  h1,
+  h4 {
+    margin-bottom: 0.4rem;
+  }
+}

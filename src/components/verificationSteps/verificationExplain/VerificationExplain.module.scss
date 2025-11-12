@@ -1,0 +1,27 @@
+.container {
+  display: flex;
+
+  .number {
+    width: 8%;
+    font-size: 3rem;
+    color: #00714b;
+  }
+
+  .content {
+    width: 92%;
+  }
+}
+
+.leftLayout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.badgesLayout,
+.explainLayout {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}

@@ -1,0 +1,38 @@
+.card {
+  padding: 2rem 1rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.button {
+  background: #004d40;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.percent {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0 0 8px;
+}

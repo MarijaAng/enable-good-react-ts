@@ -1,0 +1,20 @@
+.addEventContainer {
+  margin-top: 3rem;
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+}
+
+.buttonsActions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dateInputs {
+  display: flex;
+  gap: 1rem;
+}
+
+.meetingTitle {
+  width: 60%;
+}

@@ -1,0 +1,21 @@
+.exploreFilters {
+  display: flex;
+  justify-content: space-between;
+}
+
+.filterButtons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.filterOptions {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+  box-shadow: 0px 4px 4px 0px #00000040;
+  padding: 1rem 1.5rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+}

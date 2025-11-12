@@ -1,0 +1,8 @@
+.projectsContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 1rem;
+  row-gap: 2rem;
+  max-height: 100vh;
+  overflow-x: scroll;
+}

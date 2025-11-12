@@ -1,0 +1,47 @@
+.sectionSplit {
+  display: grid;
+  gap: 2rem;
+
+  &.ratio-50-50 {
+    grid-template-columns: 1fr 1fr;
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+      grid-template-rows: auto auto;
+
+      .left,
+      .right {
+        width: 100%;
+        height: auto;
+      }
+    }
+  }
+
+  &.ratio-70-30 {
+    grid-template-columns: 2fr 1fr;
+  }
+
+  &.ratio-30-70 {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  &.ratio-20-80 {
+    grid-template-columns: 1fr 4fr;
+  }
+
+  &.reverse {
+    direction: rtl;
+
+    .left,
+    .right {
+      direction: ltr;
+    }
+  }
+}
+
+.left,
+.right {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 0.5rem;
+}

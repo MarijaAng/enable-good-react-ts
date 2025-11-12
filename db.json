@@ -1,0 +1,640 @@
+{
+  "users": [
+    {
+      "id": "ngo-1",
+      "role": "NGO",
+      "organizationName": "Green Future Initiative",
+      "country": "Germany",
+      "focusArea": "Environmental protection",
+      "website": "https://greenfuture.org",
+      "registeredCharityNumber": "DE-932847",
+      "organizationSize": "51-200",
+      "email": "contact@greenfuture.org",
+      "partnershipGoals": [
+        "find_partners",
+        "join_projects"
+      ],
+      "shortDescription": "We aim to protect the environment through sustainable initiatives.",
+      "sdgs": [
+        "Climate Action",
+        "Life on Land",
+        "Clean Water and Sanitation"
+      ],
+      "partnerType": "companies",
+      "esg": "Environmental, Social",
+      "duration": "project-based",
+      "documents": "",
+      "plan": "starter",
+      "savedProjects": [],
+      "savedCompanies": [],
+      "password": "pass123"
+    },
+    {
+      "id": "ngo-2",
+      "role": "NGO",
+      "organizationName": "Health For All",
+      "country": "Spain",
+      "focusArea": "Public health support",
+      "website": "https://healthforall.org",
+      "registeredCharityNumber": "ES-193827",
+      "organizationSize": "11-50",
+      "email": "info@healthforall.org",
+      "partnershipGoals": [
+        "share_knowledge",
+        "join_projects"
+      ],
+      "shortDescription": "",
+      "sdgs": [
+        "Good Health and Well-Being",
+        "Zero Hunger",
+        "Reduced Inequalities"
+      ],
+      "partnerType": "companies",
+      "esg": [
+        "social"
+      ],
+      "duration": "short-term",
+      "documents": "",
+      "plan": "growth",
+      "savedProjects": [],
+      "savedCompanies": [
+        "comp-5"
+      ],
+      "password": "secure456",
+      "location": "regional"
+    },
+    {
+      "id": "ngo-3",
+      "role": "NGO",
+      "organizationName": "Equal Access",
+      "country": "Sweden",
+      "focusArea": "Education and equality",
+      "website": "https://equalaccess.org",
+      "registeredCharityNumber": "SE-555123",
+      "organizationSize": "1-10",
+      "email": "admin@equalaccess.org",
+      "partnershipGoals": [
+        "find_partners",
+        "custom_description"
+      ],
+      "shortDescription": "Collaborate with youth organizations to promote education.",
+      "sdgs": [
+        "Quality Education",
+        "Gender Equality",
+        "Reduced Inequalities"
+      ],
+      "partnerType": "companies",
+      "esg": "Governance, Social",
+      "duration": "one-time collaboration",
+      "documents": "",
+      "plan": "starter",
+      "savedProjects": [],
+      "savedCompanies": [],
+      "password": "ngoPass789"
+    },
+    {
+      "id": "ngo-4",
+      "role": "NGO",
+      "organizationName": "Oceans United",
+      "country": "Norway",
+      "focusArea": "Marine conservation",
+      "website": "https://oceansunited.org",
+      "registeredCharityNumber": "NO-874392",
+      "organizationSize": "201-500",
+      "email": "office@oceansunited.org",
+      "partnershipGoals": [
+        "share_knowledge"
+      ],
+      "shortDescription": "",
+      "sdgs": [
+        "Life Below Water",
+        "Climate Action",
+        "Partnerships for the Goals"
+      ],
+      "partnerType": "companies",
+      "esg": "Environmental",
+      "duration": "project-based",
+      "documents": "",
+      "plan": "impact",
+      "savedProjects": [],
+      "savedCompanies": [],
+      "password": "change321"
+    },
+    {
+      "id": "ngo-5",
+      "role": "NGO",
+      "organizationName": "Bright Minds",
+      "country": "Netherlands",
+      "focusArea": "Innovation in education",
+      "website": "https://brightminds.org",
+      "registeredCharityNumber": "NL-102938",
+      "organizationSize": "51-200",
+      "email": "hello@brightminds.org",
+      "partnershipGoals": [
+        "join_projects",
+        "find_partners"
+      ],
+      "shortDescription": "We innovate educational methods for sustainable learning.",
+      "sdgs": [
+        "Quality Education",
+        "Industry, Innovation and Infrastructure",
+        "Sustainable Cities and Communities"
+      ],
+      "partnerType": "companies",
+      "esg": "Social, Governance",
+      "duration": "project-based",
+      "documents": "",
+      "plan": "growth",
+      "savedProjects": [],
+      "savedCompanies": [],
+      "password": "future999"
+    }
+  ],
+  "companies": [
+    {
+      "id": "comp-1",
+      "name": "EcoTech Solutions",
+      "shortDescription": "Sustainable energy technologies",
+      "longDescription": "EcoTech Solutions develops solar, wind, and hybrid renewable energy platforms to provide clean and affordable energy to communities worldwide. Their projects focus on innovative technology integration, community engagement, and long-term sustainability. They aim to reduce global carbon emissions and support energy independence in remote regions.",
+      "vision": "We envision a world where clean energy is accessible to everyone, regardless of location. By driving renewable innovations, we hope to create a sustainable and low-carbon future for all communities.",
+      "imageUrl": "/images/companies/company1.jpg",
+      "projects": [
+        "proj-1",
+        "proj-4",
+        "proj-5",
+        "proj-6",
+        "proj-7"
+      ]
+    },
+    {
+      "id": "comp-2",
+      "name": "HealthBridge",
+      "shortDescription": "Healthcare innovation",
+      "longDescription": "HealthBridge provides advanced solutions for telemedicine and healthcare access, focusing on underserved populations. Their platforms enable remote diagnostics, patient monitoring, and faster medical response times. By collaborating with healthcare providers, they aim to bridge the gap between modern medicine and communities in need.",
+      "vision": "Our vision is to ensure equal healthcare access worldwide. We strive to empower local clinics and remote communities with innovative tools and knowledge for better health outcomes.",
+      "imageUrl": "/images/companies/company2.png",
+      "projects": [
+        "proj-2",
+        "proj-7",
+        "proj-8",
+        "proj-9",
+        "proj-10"
+      ]
+    },
+    {
+      "id": "comp-3",
+      "name": "AgroVision",
+      "shortDescription": "Smart agriculture systems",
+      "longDescription": "AgroVision develops smart agriculture technologies to optimize crop production and reduce food scarcity. Their systems use IoT devices and precision farming techniques to monitor soil, weather, and irrigation. By supporting smallholder farmers, they aim to improve yields and ensure sustainable farming practices.",
+      "vision": "We aspire to end hunger by enabling farmers with technology-driven solutions. Our goal is to make farming more efficient, sustainable, and resilient for communities worldwide.",
+      "imageUrl": "/images/companies/company3.jpg",
+      "projects": [
+        "proj-3",
+        "proj-4",
+        "proj-5"
+      ]
+    },
+    {
+      "id": "comp-4",
+      "name": "GreenBuild",
+      "shortDescription": "Eco-friendly construction",
+      "longDescription": "GreenBuild focuses on sustainable urban development, creating buildings and infrastructure that minimize environmental impact. Their solutions include energy-efficient materials, renewable energy integration, and waste reduction strategies. Projects emphasize comfort, sustainability, and long-term durability for residents.",
+      "vision": "Our vision is to create cities in harmony with nature. We want urban areas to thrive while minimizing environmental footprints and promoting green lifestyles.",
+      "imageUrl": "/images/companies/company4.jpg",
+      "projects": [
+        "proj-5",
+        "proj-6",
+        "proj-7",
+        "proj-8",
+        "proj-9"
+      ]
+    },
+    {
+      "id": "comp-5",
+      "name": "FutureEd",
+      "shortDescription": "Digital learning systems",
+      "longDescription": "FutureEd develops digital learning platforms aimed at bridging the education gap for underserved and remote communities. They provide online resources, interactive courses, and teacher training programs to enhance learning outcomes. The platform adapts to local curricula while promoting digital literacy and lifelong learning.",
+      "vision": "We envision quality education accessible to every student, regardless of geography or socioeconomic background. By leveraging technology, we aim to empower learners with the knowledge and skills needed for a brighter future.",
+      "imageUrl": "/images/companies/company5.jpg",
+      "projects": [
+        "proj-6",
+        "proj-7",
+        "proj-8",
+        "proj-9"
+      ]
+    },
+    {
+      "id": "comp-6",
+      "name": "CleanWave",
+      "shortDescription": "Water purification tech",
+      "longDescription": "CleanWave provides innovative water filtration solutions for rural and underserved regions. Their systems remove contaminants and ensure safe drinking water while being affordable and easy to maintain. They also offer community training programs to maintain and optimize water infrastructure.",
+      "vision": "We aim to provide safe and clean water for everyone. Our vision is a world where access to potable water is no longer a barrier to health and prosperity.",
+      "imageUrl": "/images/companies/company6.jpg",
+      "projects": [
+        "proj-4",
+        "proj-5",
+        "proj-6",
+        "proj-7",
+        "proj-8"
+      ]
+    },
+    {
+      "id": "comp-7",
+      "name": "CityFlow",
+      "shortDescription": "Smart urban systems",
+      "longDescription": "CityFlow creates intelligent urban planning solutions to enhance mobility, reduce congestion, and lower emissions. Their platforms use real-time data to improve public transport efficiency and urban sustainability. Projects are designed to improve citizens' quality of life through smarter infrastructure.",
+      "vision": "Our vision is to build connected, livable cities where technology supports sustainable lifestyles. We aim for urban environments that are efficient, safe, and environmentally friendly.",
+      "imageUrl": "/images/companies/company7.png",
+      "projects": [
+        "proj-8",
+        "proj-9",
+        "proj-10",
+        "proj-1",
+        "proj-2"
+      ]
+    },
+    {
+      "id": "comp-8",
+      "name": "VisionNext",
+      "shortDescription": "Corporate sustainability",
+      "longDescription": "VisionNext provides consulting for companies to align business operations with ESG principles and sustainable development goals. They help organizations implement responsible strategies that create social, environmental, and economic impact. Their services include training, auditing, and long-term sustainability planning.",
+      "vision": "We envision responsible businesses driving positive societal change. By integrating ESG into the corporate DNA, companies can achieve sustainable growth and meaningful impact.",
+      "imageUrl": "/images/companies/company8.jpg",
+      "projects": [
+        "proj-9",
+        "proj-10",
+        "proj-3",
+        "proj-4",
+        "proj-7",
+        "proj-8"
+      ]
+    },
+    {
+      "id": "comp-9",
+      "name": "AquaCare",
+      "shortDescription": "Marine & freshwater protection",
+      "longDescription": "AquaCare develops conservation technology to protect aquatic ecosystems, including reefs, rivers, and wetlands. Their projects include restoration, monitoring, and community engagement to preserve biodiversity. They aim to restore natural habitats and maintain ecological balance for future generations.",
+      "vision": "We strive for thriving oceans and freshwater ecosystems. Our vision is to protect aquatic life while ensuring sustainable use of water resources for all communities.",
+      "imageUrl": "/images/companies/company9.png",
+      "projects": [
+        "proj-10",
+        "proj-2",
+        "proj-3",
+        "proj-4",
+        "proj-5"
+      ]
+    },
+    {
+      "id": "comp-10",
+      "name": "InnoWorks",
+      "shortDescription": "Social innovation consulting",
+      "longDescription": "InnoWorks partners with NGOs and communities to design and implement projects that drive social change. They provide expertise in strategy, project management, and community engagement to maximize impact. Their goal is to empower local actors to create long-lasting social improvements.",
+      "vision": "Our vision is to foster innovation that benefits communities equitably. We aim to combine creativity, technology, and social insight to address pressing societal challenges.",
+      "imageUrl": "/images/companies/company10.png",
+      "projects": [
+        "proj-1",
+        "proj-7",
+        "proj-2",
+        "proj-5",
+        "proj-9",
+        "proj-6",
+        "proj-4"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "name": "Solar Communities",
+      "shortDescription": "Local solar installations",
+      "longDescription": "The Solar Communities project brings renewable energy solutions to rural households, enabling access to electricity where it is most needed. Through solar panels and hybrid energy systems, local communities can improve their living standards and reduce reliance on fossil fuels. The initiative also provides training for residents to maintain and optimize their solar systems for long-term sustainability.",
+      "impact": "Lower emissions and energy costs",
+      "location": "Kenya",
+      "startDate": "2023-05-12",
+      "teamContacts": [
+        {
+          "name": "Anna Peterson",
+          "company": "EcoTech Solutions"
+        },
+        {
+          "name": "Marko Iliev",
+          "company": "InnoWorks"
+        }
+      ],
+      "companiesInvolved": [
+        "comp-1",
+        "comp-10"
+      ],
+      "imageUrl": "/images/projects/project1.png",
+      "sdgs": [
+        "Affordable and Clean Energy",
+        "Climate Action"
+      ],
+      "esg": "Environmental",
+      "industry": "Energy"
+    },
+    {
+      "id": "proj-2",
+      "name": "TeleHealth Connect",
+      "shortDescription": "Telemedicine expansion",
+      "longDescription": "TeleHealth Connect expands access to medical care in remote areas through advanced telemedicine platforms. The project supports remote diagnostics, patient monitoring, and virtual consultations. By partnering with local health organizations, it helps reduce healthcare disparities and improve overall community well-being.",
+      "impact": "Improved health access",
+      "location": "Peru",
+      "startDate": "2022-11-01",
+      "teamContacts": [
+        {
+          "name": "Laura Gomez",
+          "company": "HealthBridge"
+        }
+      ],
+      "companiesInvolved": [
+        "comp-2"
+      ],
+      "imageUrl": "/images/projects/project2.jpg",
+      "sdgs": [
+        "Good Health and Well-Being",
+        "Reduced Inequalities"
+      ],
+      "esg": "Social",
+      "industry": "Health"
+    },
+    {
+      "id": "proj-3",
+      "name": "Smart Farming Labs",
+      "shortDescription": "Agritech for small farmers",
+      "longDescription": "Smart Farming Labs integrates IoT sensors and data analytics to optimize agricultural output for small farmers. The project aims to improve yields, reduce waste, and promote sustainable farming practices. Farmers receive hands-on training to maximize the efficiency and sustainability of their operations.",
+      "impact": "Higher production efficiency",
+      "location": "India",
+      "startDate": "2023-02-10",
+      "teamContacts": [
+        {
+          "name": "Ravi Kumar",
+          "company": "AgroVision"
+        }
+      ],
+      "companiesInvolved": [
+        "comp-3"
+      ],
+      "imageUrl": "/images/projects/project3.jpg",
+      "sdgs": [
+        "Zero Hunger",
+        "Decent Work and Economic Growth"
+      ],
+      "esg": "Environmental",
+      "industry": "Agriculture"
+    },
+    {
+      "id": "proj-4",
+      "name": "Clean Water Access",
+      "shortDescription": "Rural water systems",
+      "longDescription": "Clean Water Access implements water filtration units for remote communities, ensuring clean drinking water and improved health outcomes. The project includes community education on water hygiene and sustainable maintenance. By reducing waterborne diseases, it enhances quality of life and community resilience.",
+      "impact": "Reduction of waterborne diseases",
+      "location": "Nigeria",
+      "startDate": "2023-07-21",
+      "teamContacts": [
+        {
+          "name": "Anna Peterson",
+          "company": "EcoTech Solutions"
+        },
+        {
+          "name": "Sarah Lindberg",
+          "company": "CleanWave"
+        }
+      ],
+      "companiesInvolved": [
+        "comp-1",
+        "comp-6"
+      ],
+      "imageUrl": "/images/projects/project4.jpg",
+      "sdgs": [
+        "Clean Water and Sanitation",
+        "Good Health and Well-Being"
+      ],
+      "esg": "Environmental",
+      "industry": "Water & Sanitation"
+    },
+    {
+      "id": "proj-5",
+      "name": "Green Housing Initiative",
+      "shortDescription": "Eco-residential buildings",
+      "longDescription": "The Green Housing Initiative promotes sustainable construction using eco-friendly materials and designs. Projects include residential and community buildings that reduce energy consumption and environmental footprint. Residents benefit from healthier living spaces and improved community infrastructure.",
+      "impact": "Lower urban footprint",
+      "location": "Denmark",
+      "startDate": "2022-08-15",
+      "teamContacts": [
+        {
+          "name": "Lars Hansen",
+          "company": "GreenBuild"
+        }
+      ],
+      "companiesInvolved": [
+        "comp-4"
+      ],
+      "imageUrl": "/images/projects/project5.jpg",
+      "sdgs": [
+        "Sustainable Cities and Communities",
+        "Responsible Consumption and Production"
+      ],
+      "esg": "Environmental",
+      "industry": "Construction"
+    },
+    {
+      "id": "proj-6",
+      "name": "Digital Classrooms",
+      "shortDescription": "School tech solutions",
+      "longDescription": "Digital Classrooms provides online learning platforms to underserved youth in remote regions. The project offers interactive lessons, digital literacy programs, and teacher support to enhance educational outcomes. It helps bridge the digital divide and prepares students for modern academic and career challenges.",
+      "impact": "Increased literacy and opportunities",
+      "location": "Morocco",
+      "startDate": "2023-03-04",
+      "teamContacts": [
+        {
+          "name": "Amira Benali",
+          "company": "FutureEd"
+        }
+      ],
+      "companiesInvolved": [
+        "comp-5"
+      ],
+      "imageUrl": "/images/projects/project6.jpg",
+      "sdgs": [
+        "Quality Education",
+        "Reduced Inequalities"
+      ],
+      "esg": "Social",
+      "industry": "Education"
+    },
+    {
+      "id": "proj-7",
+      "name": "Health Outreach Network",
+      "shortDescription": "Mobile clinics",
+      "longDescription": "Health Outreach Network operates mobile clinics delivering vaccinations, diagnostics, and preventive care to remote areas. The project collaborates with local health authorities to improve healthcare coverage and reduce mortality. Community education initiatives accompany services to ensure long-term health benefits.",
+      "impact": "Reduced mortality",
+      "location": "Brazil",
+      "startDate": "2023-01-13",
+      "teamContacts": [
+        {
+          "name": "Laura Gomez",
+          "company": "HealthBridge"
+        },
+        {
+          "name": "Marko Iliev",
+          "company": "InnoWorks"
+        }
+      ],
+      "companiesInvolved": [
+        "comp-2",
+        "comp-10"
+      ],
+      "imageUrl": "/images/projects/project7.jpg",
+      "sdgs": [
+        "Good Health and Well-Being",
+        "Reduced Inequalities"
+      ],
+      "esg": "Social",
+      "industry": "Health"
+    },
+    {
+      "id": "proj-8",
+      "name": "Urban Mobility Hub",
+      "shortDescription": "Smart transport solutions",
+      "longDescription": "Urban Mobility Hub implements intelligent transportation systems to improve public mobility, reduce traffic congestion, and lower emissions. The project uses digital platforms to optimize routes and support eco-friendly transport modes. Citizens benefit from cleaner, safer, and more efficient urban mobility.",
+      "impact": "Reduced traffic emissions",
+      "location": "Poland",
+      "startDate": "2024-01-05",
+      "teamContacts": [
+        {
+          "name": "Piotr Nowak",
+          "company": "CityFlow"
+        }
+      ],
+      "companiesInvolved": [
+        "comp-7"
+      ],
+      "imageUrl": "/images/projects/project8.png",
+      "sdgs": [
+        "Industry, Innovation and Infrastructure",
+        "Climate Action"
+      ],
+      "esg": "Environmental",
+      "industry": "Transport"
+    },
+    {
+      "id": "proj-9",
+      "name": "Sustainable Leadership Program",
+      "shortDescription": "Corporate training initiative",
+      "longDescription": "The Sustainable Leadership Program supports corporations in implementing ESG strategies and aligning with global sustainability goals. Training modules, workshops, and consulting sessions help companies integrate sustainability into daily operations. The program fosters long-term responsibility and impact in the corporate sector.",
+      "impact": "Higher corporate responsibility",
+      "location": "Canada",
+      "startDate": "2023-10-02",
+      "teamContacts": [
+        {
+          "name": "David Clarke",
+          "company": "VisionNext"
+        }
+      ],
+      "companiesInvolved": [
+        "comp-8"
+      ],
+      "imageUrl": "/images/projects/project9.jpg",
+      "sdgs": [
+        "Decent Work and Economic Growth",
+        "Peace, Justice and Strong Institutions"
+      ],
+      "esg": "Governance",
+      "industry": "Corporate Training"
+    },
+    {
+      "id": "proj-10",
+      "name": "Blue Habitat",
+      "shortDescription": "Marine conservation",
+      "longDescription": "Blue Habitat е иницијатива насочена кон заштита и обновување на морските екосистеми со посебен фокус на рибните станишта и коралните гребени. Проектот вклучува теренски истражувања, инсталација на заштитни структури и следење на биолошката разновидност. Дополнително, локалните заедници се обучуваат за одржливо користење на природните ресурси и заштита на морската флора и фауна. Преку партнерства со компании и невладини организации, проектот има за цел да создаде долгорочно влијание врз регионалната екологија.",
+      "impact": "Biodiversity recovery",
+      "location": "Australia",
+      "startDate": "2024-02-17",
+      "teamContacts": [
+        {
+          "name": "Anna Peterson",
+          "company": "AquaCare"
+        },
+        {
+          "name": "Marko Iliev",
+          "company": "InnoWorks"
+        }
+      ],
+      "companiesInvolved": [
+        "comp-9"
+      ],
+      "imageUrl": "/images/projects/project10.jpg",
+      "sdgs": [
+        "Life Below Water",
+        "Partnerships for the Goals"
+      ],
+      "esg": "Environmental",
+      "industry": "Marine Conservation"
+    }
+  ],
+  "posts": [
+    {
+      "userName": "Marija Angjelevska",
+      "companyName": "CaocaCola",
+      "text": "Here is my second post.",
+      "imageUrl": "/images/aboutOffer.png",
+      "userAvatar": "/images/videoPerson.png",
+      "date": "2025-10-05T09:00:00.000Z"
+    },
+    {
+      "userName": "John Doe",
+      "companyName": "Asus",
+      "text": "Here is my first post1.",
+      "imageUrl": "/images/features1.jpg",
+      "userAvatar": "/images/videoPerson1.png",
+      "date": "2025-10-04T14:30:00.000Z"
+    },
+    {
+      "userName": "Marija Angjelevska",
+      "companyName": "CaocaCola",
+      "text": "Here is my first post.",
+      "userAvatar": "/images/videoPerson2.png",
+      "date": "2025-10-03T11:15:00.000Z"
+    },
+    {
+      "userName": "John Doe",
+      "companyName": "CaocaCola",
+      "imageUrl": "/images/aboutOffer.png",
+      "userAvatar": "/images/videoPerson3.png",
+      "date": "2025-10-02T16:00:00.000Z"
+    },
+    {
+      "userName": "Alice Smith",
+      "companyName": "Microsoft",
+      "text": "Excited to share our latest project!",
+      "userAvatar": "/images/videoPerson2.png",
+      "date": "2025-10-01T09:45:00.000Z"
+    },
+    {
+      "userName": "Bob Johnson",
+      "companyName": "Google",
+      "text": "Our team just launched a new initiative.",
+      "imageUrl": "/images/kindness.png",
+      "userAvatar": "/images/meeting.png",
+      "date": "2025-09-30T13:20:00.000Z"
+    },
+    {
+      "userName": "Charlie Brown",
+      "companyName": "Tesla",
+      "text": "Innovating for a better future.",
+      "imageUrl": "/images/features2.jpg",
+      "userAvatar": "/images/respect.png",
+      "date": "2025-09-29T08:10:00.000Z"
+    },
+    {
+      "id": 1759658907343,
+      "text": "Bright Minds are happy to be on this platform!",
+      "userAvatar": "images/authUser.png",
+      "imageUrl": "",
+      "companyName": "Company",
+      "userName": "Bright Minds",
+      "date": "2025-10-05T10:08:27.343Z"
+    }
+  ]
+}

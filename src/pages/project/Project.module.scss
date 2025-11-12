@@ -1,0 +1,69 @@
+.project {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.bannerImageContainer {
+  height: 100%;
+  position: relative;
+  border-radius: 5px;
+  overflow: hidden;
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .progressBar {
+    position: absolute;
+    bottom: 0.5rem;
+    left: 0.5rem;
+    right: 0.5rem;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 8px 5px;
+  }
+}
+
+.projectInfo {
+  h5 {
+    margin-bottom: 0;
+  }
+}
+
+.uploadContainer {
+  color: var(--color-green);
+  display: flex;
+  gap: 2rem;
+}
+
+.itemsPosition {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.buttonsActions {
+  width: 100%;
+  display: flex;
+  gap: 4rem;
+}
+
+.viewProfileButton {
+  width: 100%;
+  display: flex;
+  justify-content: end;
+}
+
+.mission {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+
+  p {
+    margin-bottom: 0;
+  }
+}

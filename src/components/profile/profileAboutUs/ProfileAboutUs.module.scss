@@ -1,0 +1,27 @@
+.imageContainer {
+  display: flex;
+  max-height: 25rem;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 30px;
+
+  img {
+    object-fit: cover;
+    width: 100%;
+  }
+}
+
+.mission {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+
+  p {
+    margin-bottom: 0;
+  }
+}
+
+.cardHeight {
+  height: 100%;
+}
